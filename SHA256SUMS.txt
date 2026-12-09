@@ -1,0 +1,7 @@
+38fac99a551818435814689ea337327baa02ea46e252b8f909968eca014e1a75 *firmware/NR3053-ImmortalWrt25.12.2-MeshAuto1.34.5-factory.bin
+9e7b997bf4d4272209a6a9b87b1d35024393431f5e62a2a5327bf97741111f34 *firmware/NR3053-ImmortalWrt25.12.2-MeshAuto1.34.5-sysupgrade.bin
+782783eb52be64606df6123bf8ff52000c74a6657e78625b8a65a8cca57d7bf6 *goi-apk/luci-app-meshauto-1.34.5-r1-chimesh.apk
+588c39615e0edb0bb5c9a77a9d5184baf22fc30b09e108c123eb950e27dd90cc *goi-apk/luci-app-meshauto-1.34.5-r1-coban.apk
+26759f1cf62c815cf4f44bf46457e0585bedf1bffe7213b8c96863085a20c479 *goi-apk/ucode-mod-socket-2026.01.16~85922056-r1.apk
+20e011605c8f49449440737504f51bda0ed050aa6d52f1be1abbc4c548878e4d *goi-ipk/luci-app-meshauto_1.34.5-1_all-chimesh.ipk
+ffe3c92a4892522e0f6d1dda98dbc5abbab92e41656a9a098d7e63fa1f9562ac *goi-ipk/luci-app-meshauto_1.34.5-1_all-coban.ipk
